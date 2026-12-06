@@ -1,5 +1,7 @@
 # React 🌱
 
+<p align="center"><img src="docs/banner.svg" width="100%" alt="React banner"/></p>
+
 > My notes and practice code while following the **Chai aur React** course.
 
 ![React](https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black)
